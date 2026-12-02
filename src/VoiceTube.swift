@@ -994,7 +994,7 @@ final class NarratorController: NSObject, NSWindowDelegate, AVAudioPlayerDelegat
         textView.autoresizingMask = [.width]
         textView.textContainer?.widthTracksTextView = true
         textView.delegate = self
-        textView.setAccessibilityLabel("朗读文本框")
+        textView.setAccessibilityLabel("输入")
         textView.setAccessibilityHelp("在此粘贴需要朗读的文字，最多支持约十万字")
 
         scrollView.documentView = textView
