@@ -1,0 +1,5 @@
+{
+  "api_base": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "api_key": "YOUR_API_KEY_HERE",
+  "model": "qwen-mt-plus"
+}

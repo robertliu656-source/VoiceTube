@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+*.app/
+*.icns
+*.iconset/
+config.json
+.env
+*.mp3
